@@ -2,79 +2,323 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Ehtisham | App Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Ehtisham ul Haq — QA Engineer and React Native Developer." />
+  <title>Ehtisham ul Haq | QA Engineer</title>
+  <link rel="icon" type="image/png" href="tab icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
-  <link rel="icon" href="elogo.png" type="image/png">
 </head>
 <body>
-  <header>
-    <h1 data-aos="fade-down">Ehtisham ul haq</h1>
-    <p data-aos="fade-up">App Developer | React Native | ASP.NET Core | Firebase</p>
-    <img src="Ehtisham.jpg" alt="Ehtisham" data-aos="zoom-in" data-aos-delay="300">
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Ehtisham ul Haq home">
+        <img class="brand-logo" src="tab icon.png" alt="Ehtisham ul Haq logo" />
+        <span>Ehtisham ul Haq</span>
+      </a>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        </button>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
   </header>
 
-  <section class="about" data-aos="fade-up">
-    <h2>About Me</h2>
-    <p>Keen and enthusiastic app developer focused on building efficient mobile apps using React Native. Skilled in backend development with ASP.NET Core and Firebase. Passionate about solving real-world problems with tech.</p>
-  </section>
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="availability"><span></span> Rawalpindi, Pakistan · Available for QA opportunities</div>
+        <h1>Turning software<br><span>into reliable</span><br>experiences.</h1>
+        <p class="hero-lead">BS Computer Science graduate and QA Engineer specializing in manual testing, REST API testing with Postman, regression testing, and foundational Cypress automation.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#projects">Explore my work <span>↓</span></a>
+          <a class="btn secondary" href="Ehtisham ul haq.pdf" download>Download CV <span>↓</span></a>
+        </div>
+        <div class="hero-social">
+          <a href="https://github.com/rajaEhtishamulhaq" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/ehtisham-ulhaq-831849190/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="mailto:1999ehtishamulhaq@gmail.com">Email ↗</a>
+        </div>
+      </div>
 
-  <section class="projects" data-aos="fade-right">
-    <h2>Projects</h2>
+      <div class="hero-visual">
+        <div class="portrait-orbit orbit-one"></div>
+        <div class="portrait-orbit orbit-two"></div>
+        <div class="portrait-frame"><img src="Ehtisham.jpg" alt="Ehtisham ul Haq" /></div>
+        <div class="floating-card card-code">
+          <div class="mini-icon">&lt;/&gt;</div>
+          <div><strong>QA & Automation</strong><small>Cypress · Postman</small></div>
+        </div>
+        <div class="floating-card card-test">
+          <div class="pulse-ring">✓</div>
+          <div><strong>Quality first</strong><small>Test · Track · Retest</small></div>
+        </div>
+      </div>
 
-    <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
-      <h3>🚮 Advance Garbage Collection System</h3>
-      <p><strong>Tech:</strong> React Native + ASP.NET Core</p>
-      <ul>
-        <li>QR code scanning of packages</li>
-        <li>Driver current location tracking</li>
-        <li>Multi-company & customer tracking</li>
-        <li>Service zones & live route views</li>
-      </ul>
-    </div>
+      <div class="hero-stats">
+        <article><strong>30<span>+</span></strong><p>Projects tested</p></article>
+        <article><strong>1200<span>+</span></strong><p>Bugs identified</p></article>
+        <article><strong>1<span> yr</span></strong><p>QA experience</p></article>
+      </div>
+    </section>
 
-    <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
-      <h3>💬 Chat App</h3>
-      <p><strong>Tech:</strong> React Native + Firebase</p>
-      <ul>
-        <li>Real-time messaging</li>
-        <li>Firebase authentication</li>
-        <li>Smooth, clean UI</li>
-      </ul>
-    </div>
-  </section>
+    <section class="about section container" id="about">
+      <div class="section-heading"><span>01</span><p>ABOUT ME</p></div>
+      <div class="about-grid">
+        <h2>Building trust through <em>quality</em> and detail.</h2>
+        <div class="about-copy">
+          <p>I am a BS Computer Science graduate and QA Engineer specializing in manual testing, API testing with Postman, and foundational test automation with Cypress. I test SaaS platforms and Android applications with a focus on usability, stability and regression quality.</p>
+          <p>I also bring React Native development experience and a practical understanding of ASP.NET Core, Firebase and Google Maps — helping me communicate clearly with development teams and test software from a developer's perspective.</p>
+          <div class="about-tags"><span>Detail-oriented</span><span>Quick learner</span><span>Team focused</span></div>
+        </div>
+      </div>
+    </section>
 
-  <section class="skills" data-aos="fade-up">
-    <h2>Skills</h2>
-    <div class="skill-tags">
-      <span>React Native</span>
-      <span>Firebase</span>
-      <span>ASP.NET Core</span>
-      <span>QR Code Integration</span>
-      <span>Mobile UI Design</span>
-    </div>
-  </section>
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section-heading"><span>02</span><p>WORK HISTORY</p></div>
+        <h2 class="section-title">Professional experience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date"><strong>Aug 2026</strong><span>Present</span></div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content"><span class="timeline-company">Grace Technology</span><h3>QA Engineer</h3><p>Tested Grace VPN, Bluetooth pairing, Office Reader, SM-IPTV and screen-mirroring apps on Android. Validated banner, interstitial and rewarded Google AdMob ads using test ad units. Logged and tracked defects in ClickUp and used Firebase and Android Studio for test builds and debugging.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date"><strong>Apr 2026</strong><span>Aug 2026</span></div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content"><span class="timeline-company">Outscallers</span><h3>QA Engineer</h3><p>Performed functional and regression testing for Nezamio ERP and FarmDigits farm-management SaaS. Reported, tracked and retested bugs in Jira, working directly with developers.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date"><strong>3 Months</strong><span>Experience</span></div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content"><span class="timeline-company">DevXcel</span><h3>React Native Developer</h3><p>Built and maintained cross-platform mobile app features using React Native and supported app functionality through practical implementation and testing.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-  <section class="contact" data-aos="fade-in">
-    <h2>Contact</h2>
-    <p>
-      Email: <a href="https://mailto:1999ehtishamulhaq@gmail.com">1999ehtishamulhaq@gmail.com</a>
-    </p>
-    
-    <p>GitHub: <a href="https://github.com/rajaEhtishamulhaq" target="_blank">github.com/Ehtishamulhaq</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/ehtisham-ulhaq-831849190/" target="_blank">linkedin.com/in/Ehtishamulhaq</a></p>
-  </section>
+    <section class="projects section container" id="projects">
+      <div class="section-heading"><span>03</span><p>PORTFOLIO</p></div>
+      <div class="projects-head">
+        <h2>Projects built &<br><em>quality-tested.</em></h2>
+        <p>Personal React Native applications and real products tested across SaaS platforms and Android devices.</p>
+      </div>
 
-  <footer>
-    &copy; 2025 Ehtisham | All rights reserved.
-  </footer>
+      <div class="project-subheading"><span>01</span><div><p>DEVELOPMENT</p><h3>React Native Projects</h3></div></div>
+      <div class="developed-grid">
+        <article class="developed-card featured-developed">
+          <div class="mobile-gallery garbage-gallery">
+            <button class="garbage-shot" type="button" data-gallery="garbage" data-src="Garbage collection Project/Android Large - 22.png" aria-label="Open app screen 1"><img src="Garbage collection Project/Android Large - 22.png" alt="Garbage collection app main screen" /></button>
+            <button class="garbage-shot" type="button" data-gallery="garbage" data-src="Garbage collection Project/Android Large - 54.png" aria-label="Open app screen 2"><img src="Garbage collection Project/Android Large - 54.png" alt="Garbage collection app status screen" /></button>
+            <button class="gallery-open-btn" type="button" data-gallery="garbage"><span>View all screenshots</span><b>7 images ↗</b></button>
+          </div>
+          <div class="developed-copy"><span class="project-type">Final Year Project</span><h3>Advanced Garbage Collection System</h3><p>Smart waste-management application with QR scanning, live driver tracking, collection workflows and package monitoring.</p><div class="tech"><span>React Native</span><span>C# · ASP.NET Core API</span><span>MySQL</span><span>Google Maps</span></div></div>
+        </article>
 
-  <!-- AOS JS -->
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+        <article class="developed-card">
+          <div class="mobile-gallery compact">
+            <img src="Ghap Shap App/WhatsApp Image 2026-11-30 at 6.58.30 PM.jpeg" alt="Ghap Shap chat screen" />
+            <img src="Ghap Shap App/WhatsApp Image 2026-11-30 at 6.58.30 PM (1).jpeg" alt="Ghap Shap media screen" />
+          </div>
+          <div class="developed-copy"><span class="project-type">Personal App</span><h3>Ghap Shap — Chat App</h3><p>Real-time messaging, media sharing, stories, audio/video calls and push notifications.</p><div class="tech"><span>React Native</span><span>Firebase</span><span>OneSignal</span><span>Cloudinary</span></div></div>
+        </article>
+
+        <article class="developed-card">
+          <div class="mobile-gallery compact">
+            <img src="TODO App/WhatsApp Image 2026-11-30 at 10.45.56 PM.jpeg" alt="TODO app learning screen" />
+            <img src="TODO App/WhatsApp Image 2026-11-30 at 10.45.56 PM (1).jpeg" alt="TODO app details screen" />
+          </div>
+          <div class="developed-copy"><span class="project-type">Personal App</span><h3>TODO Learning App</h3><p>A learning-focused task application created to organize mobile development and SQA topics.</p><div class="tech"><span>React Native</span><span>JavaScript</span><span>Mobile UI</span></div></div>
+        </article>
+      </div>
+
+      <div class="project-subheading"><span>02</span><div><p>QUALITY ASSURANCE</p><h3>Web & Android Testing</h3></div></div>
+      <div class="testing-project-grid">
+        <article class="tested-card"><div class="tested-image website-image"><img src="image.png" alt="Nezamio ERP SaaS platform" /><span>Web SaaS</span></div><div class="tested-copy"><h3>Nezamio ERP System</h3><p>Functional and regression testing for a complete ERP platform covering business operations, records and workflows.</p><div class="tech"><span>Functional</span><span>Regression</span><span>Jira</span></div></div></article>
+        <article class="tested-card"><div class="tested-image app-image"><div class="app-icon">VPN</div><div class="app-lines"><i></i><i></i><i></i></div><span>Android App</span></div><div class="tested-copy"><h3>Grace VPN</h3><p>Validated VPN connectivity, connection stability, usability and real-device behavior.</p><div class="tech"><span>Mobile Testing</span><span>Regression</span><span>Android</span></div></div></article>
+        <article class="tested-card"><div class="tested-image app-image"><div class="app-icon">BT</div><div class="app-lines"><i></i><i></i><i></i></div><span>Android App</span></div><div class="tested-copy"><h3>Bluetooth Connection App</h3><p>Tested device pairing, connection, disconnection and reconnection flows on Android devices.</p><div class="tech"><span>Bluetooth</span><span>Functional</span><span>Android</span></div></div></article>
+        <article class="tested-card"><div class="tested-image app-image"><div class="app-icon">DOC</div><div class="app-lines"><i></i><i></i><i></i></div><span>Android App</span></div><div class="tested-copy"><h3>Office Reader App</h3><p>Verified document opening, navigation, rendering and reading functionality across supported formats.</p><div class="tech"><span>File Handling</span><span>UI Testing</span><span>Android</span></div></div></article>
+        <article class="tested-card"><div class="tested-image app-image"><div class="app-icon">TV</div><div class="app-lines"><i></i><i></i><i></i></div><span>Android App</span></div><div class="tested-copy"><h3>SM-IPTV & Screen Mirroring</h3><p>Tested streaming playback, channel stability, casting and screen-mirror behavior.</p><div class="tech"><span>Streaming</span><span>Usability</span><span>Android</span></div></div></article>
+        <article class="tested-card"><div class="tested-image website-image"><div class="farm-ui"><b>FarmDigits</b><span>Farm operations</span><i></i><i></i></div><span>Web SaaS</span></div><div class="tested-copy"><h3>FarmDigits Farm Management</h3><p>Functional and regression testing for end-to-end farm operations on a SaaS web platform.</p><div class="tech"><span>SaaS</span><span>Regression</span><span>Jira</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="testing section" id="testing">
+      <div class="container">
+        <div class="section-heading"><span>04</span><p>QA TOOLKIT</p></div>
+        <h2 class="section-title">How I ensure quality</h2>
+        <div class="testing-grid">
+          <article><span class="tool-no">01</span><h3>Manual & SQA Testing</h3><p>Functional, regression, UI/UX, smoke and mobile testing with structured test cases, defect lifecycle and retesting.</p></article>
+          <article><span class="tool-no">02</span><h3>API Testing</h3><p>REST API testing with Postman: HTTP methods, status codes, headers, JSON payloads, authentication, positive/negative cases and response validation.</p></article>
+          <article><span class="tool-no">03</span><h3>Test Automation</h3><p>Basic Selenium and Cypress automation, developing reusable browser flows, assertions, element interaction and regression scripts.</p></article>
+          <article><span class="tool-no">04</span><h3>SQL & Data Validation</h3><p>Basic SQL queries for insert, update, select and joins, plus backend data verification during testing.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section container" id="skills">
+      <div class="section-heading"><span>05</span><p>MY ARSENAL</p></div>
+      <h2 class="section-title">Skills & technologies</h2>
+      <div class="skills-grid">
+        <article><h3>Testing & QA</h3><div class="skill-cloud"><span>Manual Testing</span><span>Functional</span><span>Regression</span><span>Mobile Testing</span><span>SaaS Testing</span><span>Ad Integration Testing</span><span>SDLC</span><span>STLC</span></div></article>
+        <article><h3>Automation & API</h3><div class="skill-cloud"><span>Cypress</span><span>Selenium Basics</span><span>Postman</span><span>REST APIs</span><span>Test Cases</span><span>Bug Life Cycle</span></div></article>
+        <article><h3>Development & Data</h3><div class="skill-cloud"><span>React Native</span><span>JavaScript</span><span>C++</span><span>Java</span><span>C#</span><span>ASP.NET</span><span>Firebase</span><span>SQL</span><span>HTML & CSS</span></div></article>
+        <article><h3>Tools & Platforms</h3><div class="skill-cloud"><span>Jira</span><span>ClickUp</span><span>Postman</span><span>Cypress</span><span>Android Studio</span><span>Microsoft 365</span></div></article>
+        <article><h3>Google AdMob & Ad Testing</h3><div class="skill-cloud"><span>Banner Ads</span><span>Interstitial Ads</span><span>Rewarded Ads</span><span>Native Ads</span><span>Test Ad Units</span><span>Ad Load/Display</span><span>Close Behavior</span><span>User Flow Validation</span></div></article>
+      </div>
+    </section>
+
+    <section class="certificates section container" id="certificates">
+      <div class="section-heading"><span>05</span><p>CERTIFICATIONS</p></div>
+      <h2 class="section-title">Credentials & learning</h2>
+      <div class="certificate-grid">
+        <article class="certificate-card">
+          <div class="certificate-mark">CO</div>
+          <div><span>Coursera Certificate</span><h3>Foundations of Software Testing and Validation</h3><p>Software testing principles, validation concepts and quality assurance foundations.</p><a href="Coursera JGP4DXNXMBEC (1).pdf" target="_blank" rel="noreferrer">View certificate ↗</a></div>
+        </article>
+        <article class="certificate-card">
+          <div class="certificate-mark">IT</div>
+          <div><span>Diploma</span><h3>One-Year Diploma in Information Technology</h3><p>Government College of Technology — IT foundations and practical computer skills.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section container" id="contact">
+      <div class="contact-card">
+        <div><div class="section-heading"><span>06</span><p>GET IN TOUCH</p></div><h2>Let’s build quality<br><em>together.</em></h2></div>
+        <div class="contact-links">
+          <a href="mailto:1999ehtishamulhaq@gmail.com"><div><span>Email</span><strong>1999ehtishamulhaq@gmail.com</strong></div><b>↗</b></a>
+          <a href="https://wa.me/923102497711?text=Hello%20Ehtisham%2C%20I%20would%20like%20to%20discuss%20an%20opportunity." target="_blank" rel="noreferrer"><div><span>WhatsApp</span><strong>+92 310 2497711</strong></div><b>↗</b></a>
+          <a href="https://www.linkedin.com/in/ehtisham-ulhaq-831849190/" target="_blank" rel="noreferrer"><div><span>LinkedIn</span><strong>ehtisham-ulhaq</strong></div><b>↗</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container"><div class="brand"><img class="brand-logo" src="tab icon.png" alt="Ehtisham ul Haq logo" /><span>Ehtisham ul Haq</span></div><p>QA Engineer · React Native Developer</p><p>© 2026 Ehtisham ul Haq</p></footer>
+
+  <div class="gallery-modal" id="gallery-modal" role="dialog" aria-modal="true" aria-label="Project screenshots" aria-hidden="true">
+    <button class="gallery-close" type="button" aria-label="Close screenshot window">×</button>
+    <button class="gallery-arrow gallery-prev" type="button" aria-label="Previous screenshot">‹</button>
+    <div class="gallery-stage"><img id="gallery-image" src="" alt="Project screenshot" /><p id="gallery-caption"></p></div>
+    <button class="gallery-arrow gallery-next" type="button" aria-label="Next screenshot">›</button>
+    <div class="gallery-thumbs" id="gallery-thumbs"></div>
+  </div>
+
   <script>
-    AOS.init({ duration: 1000 });
+    const root = document.documentElement;
+    const themeToggle = document.querySelector('.theme-toggle');
+    const savedTheme = localStorage.getItem('portfolio-theme');
+    if (savedTheme) root.dataset.theme = savedTheme;
+    else if (window.matchMedia('(prefers-color-scheme: light)').matches) root.dataset.theme = 'light';
+
+    themeToggle.addEventListener('click', () => {
+      const next = root.dataset.theme === 'light' ? 'dark' : 'light';
+      root.dataset.theme = next;
+      localStorage.setItem('portfolio-theme', next);
+    });
+
+    const menuButton = document.querySelector('.menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+    menuButton.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuButton.classList.toggle('open', open);
+      menuButton.setAttribute('aria-expanded', open);
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => { navLinks.classList.remove('open'); menuButton.classList.remove('open'); }));
+
+    const glow = document.querySelector('.cursor-glow');
+    window.addEventListener('pointermove', e => { glow.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`; });
+
+    const sections = [...document.querySelectorAll('main section[id]')];
+    const navItems = [...document.querySelectorAll('.nav-links a')];
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => { if (entry.isIntersecting) navItems.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id)); });
+    }, { rootMargin: '-35% 0px -55%', threshold: 0 });
+    sections.forEach(section => observer.observe(section));
+
+    const revealTargets = document.querySelectorAll('.section-heading, .about-grid, .developed-card, .tested-card, .timeline-item, .testing-grid article, .skills-grid article, .certificate-card, .contact-card');
+    revealTargets.forEach(element => element.classList.add('reveal'));
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealTargets.forEach(element => revealObserver.observe(element));
+
+    const garbageShots = document.querySelectorAll('.garbage-shot');
+    const galleryModal = document.getElementById('gallery-modal');
+    const galleryImage = document.getElementById('gallery-image');
+    const galleryCaption = document.getElementById('gallery-caption');
+    const galleryThumbs = document.getElementById('gallery-thumbs');
+    const garbageScreenshots = [
+      ['Garbage collection Project/Android Large - 22.png', 'Mobile app — main screen'],
+      ['Garbage collection Project/Android Large - 54.png', 'Mobile app — tracking screen'],
+      ['Garbage collection Project/add service area.PNG', 'Service area management'],
+      ['Garbage collection Project/complaints.PNG', 'Complaints dashboard'],
+      ['Garbage collection Project/Company dashboard.PNG', 'Company dashboard'],
+      ['Print or view barcode.PNG', 'Barcode printing and viewing'],
+      ['driver dashboard.PNG', 'Driver dashboard']
+    ];
+    let activeGallery = garbageScreenshots;
+    let activeIndex = 0;
+
+    function renderGallery(index) {
+      activeIndex = (index + activeGallery.length) % activeGallery.length;
+      galleryImage.src = activeGallery[activeIndex][0];
+      galleryImage.alt = activeGallery[activeIndex][1];
+      galleryCaption.textContent = `${activeIndex + 1} / ${activeGallery.length} — ${activeGallery[activeIndex][1]}`;
+      [...galleryThumbs.children].forEach((thumb, i) => thumb.classList.toggle('active', i === activeIndex));
+    }
+
+    function openGallery(index = 0) {
+      activeGallery = garbageScreenshots;
+      galleryThumbs.innerHTML = activeGallery.map((item, i) => `<button type="button" class="gallery-thumb" aria-label="Open ${item[1]}"><img src="${item[0]}" alt="" /></button>`).join('');
+      [...galleryThumbs.children].forEach((thumb, i) => thumb.addEventListener('click', () => renderGallery(i)));
+      renderGallery(index);
+      galleryModal.classList.add('open');
+      galleryModal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('gallery-open');
+    }
+
+    function closeGallery() {
+      galleryModal.classList.remove('open');
+      galleryModal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('gallery-open');
+    }
+
+    document.querySelectorAll('[data-gallery="garbage"]').forEach(trigger => trigger.addEventListener('click', () => {
+      const source = trigger.dataset.src;
+      openGallery(source ? activeGallery.findIndex(item => item[0] === source) : 0);
+    }));
+    document.querySelector('.gallery-close').addEventListener('click', closeGallery);
+    document.querySelector('.gallery-prev').addEventListener('click', () => renderGallery(activeIndex - 1));
+    document.querySelector('.gallery-next').addEventListener('click', () => renderGallery(activeIndex + 1));
+    galleryModal.addEventListener('click', event => { if (event.target === galleryModal) closeGallery(); });
+    document.addEventListener('keydown', event => {
+      if (!galleryModal.classList.contains('open')) return;
+      if (event.key === 'Escape') closeGallery();
+      if (event.key === 'ArrowLeft') renderGallery(activeIndex - 1);
+      if (event.key === 'ArrowRight') renderGallery(activeIndex + 1);
+    });
   </script>
 </body>
 </html>
